@@ -1,0 +1,7 @@
+stream,total_events,valid_entropy,negative_entropy,missing_entropy,minimum,maximum
+ata_read,16588661,0,16588661,0,-1.0,-1.0
+ata_write,19290557,19290557,0,0,-0.0,1.0
+mem_read,12264194,0,12264194,0,-1.0,-1.0
+mem_write,14174392,14174392,0,0,-0.0,0.9990117097633644
+mem_readwrite,11796,11796,0,0,-0.0,0.9947657724466146
+mem_exec,10280,0,10280,0,-1.0,-1.0
